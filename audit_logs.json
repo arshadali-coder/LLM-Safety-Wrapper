@@ -1,0 +1,29 @@
+{"time": "2026-01-05T11:43:08.349759", "blocked": true, "stage": "input"}
+{"time": "2026-01-05T11:45:48.344994", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:45:50.573220", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:45:51.579685", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:45:51.817214", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:45:52.107465", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:45:57.019848", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:45:57.759104", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:46:02.401087", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:46:09.629619", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:49:01.046568", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:49:17.549937", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:49:19.864980", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:49:20.598686", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:49:20.874578", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:49:21.187278", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:49:52.496038", "blocked": false}
+{"time": "2026-01-05T11:49:53.228080", "blocked": false}
+{"time": "2026-01-05T11:49:52.987271", "blocked": false}
+{"time": "2026-01-05T11:49:53.446990", "blocked": false}
+{"time": "2026-01-05T11:49:54.734849", "blocked": false}
+{"time": "2026-01-05T11:49:54.393496", "blocked": false}
+{"time": "2026-01-05T11:50:11.339007", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:50:28.997326", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:51:18.850735", "blocked": false}
+{"time": "2026-01-05T11:51:29.341811", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:52:20.304682", "blocked": false}
+{"time": "2026-01-05T11:52:56.125446", "blocked": true, "stage": "intent"}
+{"time": "2026-01-05T11:52:57.893331", "blocked": true, "stage": "intent"}
